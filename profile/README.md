@@ -58,5 +58,6 @@ If you have published a Zarr convention, please [add it to the table below](http
 | cf | CF semantic metadata |  0c0a02d2-8a95-4303-8b62-16a50b439d74 | <https://github.com/christophenoel/zarr-cf> |
 | dggs | Discrete Global Grid Systems | 7b255807-140c-42ca-97f6-7a1cfecdbc38 | <https://github.com/zarr-conventions/dggs> |
 | stac | Embedding or referencing STAC metadata in Zarr group attributes | b3703368-7e7e-4e8e-9e0e-6d0f0d5e8e8e | <https://github.com/zarr-conventions/stac> |
+| zarr_vectors | Spatially chunked, multi-resolution vector data (point clouds, meshes, skeletons, streamlines, graphs) | 66268a61-7833-4995-bbcb-233bb417dae5 | <https://github.com/Andrew-Keenlyside/zarr-vectors> |
 
 
